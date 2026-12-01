@@ -3,9 +3,8 @@
 
 ---
 
-🎓 **Egresado de Ingeniería en Informática**  
+🎓 **Desarrollador de Software**  
 📍 Puerto Montt – Chile  
-💼 Buscando oportunidades de práctica profesional o posición junior  
 📧 victorremolcoy6@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/victor-remolcoy) | [GitHub](https://github.com/viremolcoy) | [CV](https://github.com/viremolcoy/viremolcoy/blob/main/CV%20Victor%20Remolcoy%20en%20Espa%C3%B1ol.pdf) 
 
